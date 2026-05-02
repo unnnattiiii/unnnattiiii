@@ -1,7 +1,5 @@
 # Hi 👋, I'm Unnati Moradiya
 
-### 🧬 About Me
-
 I work at the intersection of **bioinformatics, data science, and Artificial Intelligence** 
 to analyze complex biological systems. My work focuses on **genomics, transcriptomics, 
 RNA-seq analysis, and scalable pipeline development**, combining programming, statistics, 
