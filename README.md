@@ -1,9 +1,11 @@
 # Hi 👋, I'm Unnati Moradiya
 
-### Bioinformatics | Computational Genomics | RNA-seq Pipelines
+### 🧬 About Me
 
-MS Bioinformatics student at Northeastern University, passionate about building 
-reproducible, scalable computational pipelines for genomic data analysis.
+I work at the intersection of **bioinformatics, data science, and computational biology** 
+to analyze complex biological systems. My work focuses on **genomics, transcriptomics, 
+RNA-seq analysis, and scalable pipeline development**, combining programming, statistics, 
+and HPC computing to uncover biological insights.
 
 ---
 
