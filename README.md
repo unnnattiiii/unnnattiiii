@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi 👋, I'm Unnati Moradiya
 
-<!--
-**unnnattiiii/unnnattiiii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Bioinformatics | Computational Genomics | RNA-seq Pipelines
 
-Here are some ideas to get you started:
+MS Bioinformatics student at Northeastern University, passionate about building 
+reproducible, scalable computational pipelines for genomic data analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🧬 About Me
+- 🎓 MS Bioinformatics — Northeastern University (Boston, MA)
+- 🔬 Focus: RNA-seq analysis, variant calling, single-cell genomics
+- 💻 Building containerized bioinformatics pipelines with Nextflow DSL2
+- 🖥️ Experience running workflows on HPC clusters (SLURM)
+- 🌱 Currently sharpening: Nextflow, Docker/Singularity, DESeq2, scRNA-seq
+
+---
+
+### 🛠️ Tech Stack
+**Languages:** Python | R | Bash  
+**Pipeline Tools:** Nextflow DSL2 | GATK | SLURM  
+**Containers:** Docker | Singularity  
+**Genomics:** HISAT2 | STAR | featureCounts | DESeq2 | Seurat | FastQC | fastp  
+**Other:** Git | Linux | HPC
+
+---
+
+### 📌 Featured Projects
+
+🔬 **[RNA-seq Nextflow Pipeline](https://github.com/unnnattiiii/rnaseq-nextflow-pipeline)**  
+Modular, containerized RNA-seq pipeline built with Nextflow DSL2.  
+FastQC → fastp → HISAT2 → featureCounts → MultiQC  
+Runs locally with Docker and scales to HPC with Singularity + SLURM.
+
+---
+
+### 📫 Reach Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/unnatimoradiya)  
+📧 moradiya.u@northeastern.edu
